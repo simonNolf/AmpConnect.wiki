@@ -1,3 +1,3 @@
-description [desc]
+[description]
 
-[desc]: https://github.com/simonNolf/AmpliConnect/wiki/description
+[description]: https://github.com/simonNolf/AmpliConnect/wiki/description
