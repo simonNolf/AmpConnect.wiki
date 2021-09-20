@@ -1,1 +1,1 @@
-les solutions déja existantes sont :
+aucun produit déjà existants ne prend tout en charge. Certes, il y a déjà certaines compagnies qui ont implémentées l'une ou l'autre fonctionnalité mais aucune n'a déjà tout regroupé.
