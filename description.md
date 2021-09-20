@@ -1,1 +1,1 @@
-le projet cinsiste a adapter les vieux ampli qui n'on pas forcément de prise jack afin de les rendre a nouveau utilisable au moyen d'une puce Raspberry pie et ainsi leur donner une nouvelle vie en leur donnant accès a tous les sites de streaming tel que Spotify, Deezer.
+le projet consiste a adapter les vieux amplis qui n'on pas forcément de prise jack afin de les rendre a nouveau utilisable au moyen d'une puce Raspberry pie et ainsi leur donner une nouvelle vie en leur donnant accès a tous les sites de streaming tel que Spotify, Deezer.
