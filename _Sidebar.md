@@ -6,7 +6,7 @@
 * [objectif et valeur ajoutée]
 * [technologies utilisées]
 
-[technologies utilisées]: https://github.com/simonNolf/AmpliConnect/wiki/objectifs-et-valeur-ajout%C3%A9e-au-produit-actuel
+[technologies utilisées]: https://github.com/simonNolf/AmpliConnect/wiki/technologies
 [objectif et valeur ajoutée]: https://github.com/simonNolf/AmpliConnect/wiki/objectifs-et-valeur-ajout%C3%A9e-au-produit-actuel
 [solutions existantes]: https://github.com/simonNolf/AmpliConnect/wiki/solution
 [description du projet]: https://github.com/simonNolf/AmpliConnect/wiki/description
