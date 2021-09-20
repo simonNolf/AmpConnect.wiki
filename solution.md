@@ -1,1 +1,1 @@
-aucun produit déjà existants ne prend tout en charge. Certes, il y a déjà certaines compagnies qui ont implémentées l'une ou l'autre fonctionnalité mais aucune n'a déjà tout regroupé.
+Aucun produit déjà existant ne prend toutes nos fonctionnalités en charge. Certes, il y a déjà certaines compagnies qui en ont implémentées l'une ou l'autre mais aucunes n'a déjà tout regroupé.
