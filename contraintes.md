@@ -1,0 +1,1 @@
+les contraintes que l'on pourrait rencontrer seraient
