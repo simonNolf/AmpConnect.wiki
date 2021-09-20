@@ -1,1 +1,3 @@
-les différentes fonctionnalité de ce sprojet sont :
+### les différentes fonctionnalité de ce projet sont :
+* Permettre a de vieux amplis de se connecter a internet afin de jouer de la musique à la demande du client. L'ampli pourra donc se connecter à toutes sortes de plateformes de streaming tels que Spotify, Deezer, YouTube,... mais également au DAB + afin de permettre a l'utilisateur d'écouter la radio s'il le désire.
+* l'utilisation de reconnaissance vocales pour permette à l'utilisateur d'utiliser sa voix à la place de son périphérique connecter.
