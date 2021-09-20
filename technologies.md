@@ -2,7 +2,7 @@ nos technologies utilisées seront :
 ### pour l'ampli :
 * un rasberry pie
 * un arduino
-### pour l'amplication :
+### pour l'application :
 * du java pour le développement
 ### pour le site Web:
 * angular pour le Front-End
