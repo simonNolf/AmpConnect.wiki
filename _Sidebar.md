@@ -54,7 +54,8 @@
 * [Sprint 3]
 
 [Sprint 1]: #
-[Sprint
+[Sprint 2]: #
+[Sprint 3]: #
 ### 6. Technologies
 * [technologies utilisées]
 
@@ -69,18 +70,30 @@
 * [fonctionnement intéressant]
 * [SHEMA]
 
+[construction du projet]: #
 [solutions existantes]: https://github.com/simonNolf/AmpliConnect/wiki/solution
-
+[Bonnes pratique et Linter]: #
+[structure du Backend]: #
+[conception de la DB]: #
+[présentation de l'API]: #
+[fonctionnement intéressant]: #
+[SHEMA]: #
 ### 8. Testing
 * [test unitaires]
 * [test d'intégration]
 * [test End2End]
 
+[test unitaires]: #
+[test d'intégration]: #
+[test End2End]: #
 ### 9. Sécurité
 * [sécurité]
 
+[sécurité]: https://github.com/simonNolf/AmpConnect/wiki/S%C3%A9curit%C3%A9
 ### 10.Devops
 * [réalisation dans le cadre du cours de Mr Castiaux]
+
+[réalisation dans le cadre du cours de Mr Castiaux]
 
 ### 11. GDPR
 * [réflexions et mesures mise en place]
