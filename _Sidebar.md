@@ -104,7 +104,7 @@
 [réalisation dans le cadre du cours de Mr Castiaux]: https://github.com/simonNolf/AmpConnect/wiki/DevOps
 
 ## 11. GDPR
-* [réflexions et mesures mise en place]
+* [réflexions et mesures mises en place]
 
 [réflexions et mesures mises en place]: https://github.com/simonNolf/AmpConnect/wiki/GDPR
 
