@@ -4,7 +4,8 @@
 En temps qu'administrateur je souhaite pouvoir être capable de connecter le RaspBerry pi à Deezer Connect afin de pouvoir streamer des musiques Deezer sur mon ampli depuis mon pc.
 
 ## User Story n °2: site web vitrine
-- En temps qu'utilisateur, je souhaite avoir un siteafin d'y retrouver toutes les informations relatives au produit AmpConnect.
+- En temps qu'utilisateur, je souhaite avoir un site 
+  afin d'y retrouver toutes les informations relatives au produit AmpConnect.
 
 ## User Story n °3: Ampli On / Off
 
