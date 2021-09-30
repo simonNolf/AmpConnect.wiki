@@ -1,7 +1,7 @@
 # Liens des User Story
 
 ## User Story n °1: Admin Deezer connection
-- <a href="https://www.notion.so/US-1-Admin-Deezer-connection-d8104d20d3c44f67a5c4208762ca7f40></a>
+- [Admin Deezer connection](https://www.notion.so/US-1-Admin-Deezer-connection-d8104d20d3c44f67a5c4208762ca7f40)
 
 ## User Story n °2: site web vitrine
 
