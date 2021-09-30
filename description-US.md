@@ -17,6 +17,7 @@
 - [ ] Coder l'Arduino afin de gérer un interrupteur permettant la mise sous tension de l'ampli
 
 ### Estimation de la durée
+Tache moyenne
 15h
 
 ### Critère d'acceptation
