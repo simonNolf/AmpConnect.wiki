@@ -49,3 +49,38 @@ Tache moyenne
 
 ### Maquette
 <a href="https://ibb.co/sbDGNJP"><img src="https://i.ibb.co/bQyZCR3/sch-ma.png" alt="sch-ma" border="0"></a>
+
+## User Story n°5 : Ampli volume UP / DOWN
+### Description
+```
+- En tant qu' utilisateur Invité ou Administrateur
+- Je souhaite pouvoir modifier le volume de l'amplificateur depuis l'interface web ou mobile
+- Afin de pouvoir écouter la musique comme je le souhaite
+```
+
+Afin de pourvoir augmenter ou diminuer le volume sur l'ampli , le volume doit être modifiable depuis l'interface WEB.
+
+Pour ce faire, il faut connecter un Arduino à l'alimentation d'un ampli.
+
+Cet Arduino communique avec un Raspberry afin d'obtenir une connexion a l'API.
+
+### Technical Task
+
+- [ ] Lier l'ampli à l'Arduino
+- [ ] faire communiquer l'Arduino au Raspberry
+- [ ] Coder l'Arduino afin d' augmenter ou de diminuer le volume de l'ampli
+- [ ] Contrôler le volume de l'ampli depuis l'interface mobile
+- [ ] Contrôler le volume de l'ampli depuis l'interface web
+- [ ] Ajouter un retour après chaque modifications de volume pour valider la réception de l'information par l'arduino
+
+### Estimation de la durée
+Tache moyenne
+10h
+
+### Critère d'acceptation
+
+- [ ] Le son augmente à distance en appuyant sur le bouton de l'interface web / mobile
+- [ ] Le son diminue à distance en appuyant sur le bouton de l'interface web / mobile
+
+### Maquette
+<a href="https://ibb.co/sbDGNJP"><img src="https://i.ibb.co/bQyZCR3/sch-ma.png" alt="sch-ma" border="0"></a>
