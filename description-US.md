@@ -12,11 +12,14 @@
 
 ### Technical Task
 
-- [x] Lier l'ampli à l'Arduino
-- [x] faire communiquer l'Arduino au Raspberry
-- [x] Coder l'Arduino afin d'allumer l'ampli
+- [ ] Lier l'ampli à l'Arduino
+- [ ] faire communiquer l'Arduino au Raspberry
+- [ ] Coder l'Arduino afin d'allumer l'ampli
 
 ### Estimation de la durée
 15h
 
+### Critère d'acceptation
 
+- [ ] L'ampli est allumable à distance
+- [ ] L'ampli est éteignable à distance
