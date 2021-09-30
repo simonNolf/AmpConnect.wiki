@@ -5,7 +5,7 @@
 ## User Story n°3 : Alimentation Ampli On-Off
 ### Description
 ```
-- En tant que utilisateur
+- En tant que utilisateur Invité ou Administrateur
 - Je souhaite pouvoir allumer l'ampli
 - Afin de pouvoir écouter ma musique
 ```
