@@ -10,11 +10,11 @@
 - Afin de pouvoir écouter ma musique
 ```
 
-Afin de pourvoir jouer un son sur l'ampli , celui-ci doit être allumable depuis la page d'administration du site.
+Afin de pourvoir jouer un son sur l'ampli , celui-ci doit être allumable depuis l'interface WEB.
 
 Pour ce faire, il faut connecter un Arduino à l'alimentation d'un ampli.
 
-Cet Arduino communique avec un Raspberry afin d'obtenir une connexion au site Administrateur.
+Cet Arduino communique avec un Raspberry afin d'obtenir une connexion a l'API.
 
 ### Technical Task
 
