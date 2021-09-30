@@ -30,3 +30,6 @@ Tache moyenne
 
 - [ ] L'ampli est allumable à distance
 - [ ] L'ampli est éteignable à distance
+
+### Maquette
+<a href="https://ibb.co/sbDGNJP"><img src="https://i.ibb.co/bQyZCR3/sch-ma.png" alt="sch-ma" border="0"></a>
