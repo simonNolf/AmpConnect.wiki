@@ -58,7 +58,7 @@
 * [Sprint 3]
 
 
-[suivi d'avancement]: 
+[suivi d'avancement]: https://github.com/simonNolf/AmpConnect/wiki/suivi
 [Sprint 1]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-1
 [Sprint 2]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-2
 [Sprint 3]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-3
