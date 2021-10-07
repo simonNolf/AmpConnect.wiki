@@ -13,4 +13,4 @@
  
 * Louis : Continue a travailler sur la us concernant spotify connect ( us : 7 )
 
-/*responsable : Bouhdid Wassim*/
+**responsable : Bouhdid Wassim**
