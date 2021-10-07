@@ -21,7 +21,7 @@ Nous avons communiquer via Discord tout au long du Sprint, Lorsque nous avions u
 La démo devait être OK, mais nous avons subi un problème de discoverabilité qui fais que nous n'arrivions pas à jouer de la musique durant la démo or, cela fonctionnait lorsque nous avons tester de notre côté. A part cela, le client est content de l'avancement du projet.
 
 
-# Sprint Rétrospective  Responsable : 
+# Sprint Rétrospective  Responsable : Wassim
 Le Sprint s'est déroulé assez bien malgré le retard accumulé.
-La communication dans le groupe s'est assez bien dérulée.
-Je pense que le retard pris durant ce Sprint viens du fait que nous avons d'abord fait nos formations afin d'aquerir les compétences nécéssaires au développement du produit.
+La communication dans le groupe s'est assez bien déroulée.
+Je pense que le retard pris durant ce Sprint viens du fait que nous avons d'abord fait nos formations afin d'acquérir les compétences nécessaires au développement du produit.
