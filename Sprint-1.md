@@ -1,4 +1,4 @@
-# Sprint Planning Meeting ** Responsable : **
+# Sprint Planning Meeting **Responsable** : **
 Wassim : architecture des sites vitrines et site web (5)
 Nathan : modification du volume( attente du matériel) (6)
 Simon : structure de l'application mobile (7)
