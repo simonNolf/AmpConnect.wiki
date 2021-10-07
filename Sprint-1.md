@@ -1,4 +1,4 @@
-# Sprint review
+# Sprint Planning Meeting
 Wassim : architecture des sites vitrines et site web (5)
 Nathan : modification du volume( attente du matériel) (6)
 Simon : structure de l'application mobile (7)
@@ -8,8 +8,14 @@ Saskia : Maquette de l'application mobile (3)
 Sébastien : 
 
 
-# scrum review
-Nous avons communiquer via Discord tout au long du Sprint, Lorsque nous avions un problème, 
-# démo 
+# Daily Scrum Meeting
+Nous avons communiquer via Discord tout au long du Sprint, Lorsque nous avions un problème, Nous demandions sur le serveur Discord afin d'être éclairci sur certains points. 
 
-# sprint rétrospectif
+# sprint Review
+La démo devait être OK, mais nous avons subi un problème de discoverabilité qui fais que nous n'arrivions pas à jouer de la musique durant la démo or, cela fonctionnait lorsque nous avons tester de notre côté. A part cela, le client est content de l'avancement du projet.
+
+
+# Sprint Rétrospective
+Le Sprint s'est déroulé assez bien malgré le retard accumulé.
+La communication dans le groupe s'est assez bien dérulée.
+Je pense que le retard pris durant ce Sprint viens du fait que nous avons d'abord fait nos formations afin d'aquerir les compétences nécéssaires au développement du produit.
