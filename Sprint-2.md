@@ -12,3 +12,5 @@
 * Nathan : développement sur Arduino pour être capable d'augmenter et de diminuer le son d'un ampli l'ampli ( us : 5 ) 
  
 * Louis : Continue a travailler sur la us concernant spotify connect ( us : 7 )
+
+/*responsable : Bouhdid Wassim*/
