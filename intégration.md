@@ -1,1 +1,1 @@
-Les différent aspect d’intégration de notre projet est de réutiliser les vieux ampli qui ne sont plus forcément utilisable actuellement afin de les rendre réutilisable.
+Les différents aspects d’intégration de notre projet est de réutiliser les vieux amplis qui ne sont plus forcément utilisables actuellement afin de les rendre réutilisable.
