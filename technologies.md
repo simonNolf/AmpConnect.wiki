@@ -3,7 +3,7 @@ nos technologies utilisées seront :
 * un rasberry pie
 * un arduino
 ### pour l'application :
-* du java pour le développement
+* du kotlin pour le développement
 ### pour le site Web:
 * angular pour le Front-End
 * Express pour le Backend
