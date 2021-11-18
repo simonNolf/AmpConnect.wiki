@@ -1,1 +1,1 @@
-zd
+l'utilisateur est toute personne possédant un vieux ampli qui a juste une prise son et qui veux appliquer le produit dessus.
