@@ -59,7 +59,7 @@
 * [Sprint 4]
 
 
-[Suivi d'avancement]: https://github.com/simonNolf/AmpConnect/wiki/suivi
+[Suivi d'avancement]: https://ephec.sharepoint.com/:x:/s/Projetdintgration2021Etudiants-Groupe02-ampliconnect/EcsHLdRdrfxAobawKoM2D1ABjDFusZ2-XJN5FaIolxSXKg?e=V4X5ga
 [Sprint 1]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-1
 [Sprint 2]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-2
 [Sprint 3]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-3
