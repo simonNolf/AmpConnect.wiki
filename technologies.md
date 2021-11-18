@@ -4,6 +4,9 @@ nos technologies utilisées seront :
 * un arduino
 ### pour l'application :
 * du kotlin pour le développement
+
+Nous avons décider d'utiliser Kotlin car, Ils 'agit du langage le plus utilisé en développement android. 
+
 ### pour le site Web:
 * angular pour le Front-End
 * Express pour le Backend
