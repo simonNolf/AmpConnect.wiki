@@ -1,1 +1,1 @@
-GDPR
+Nous n'avons pas de GDPR a mettre ne place car, un fera téléchargé a notre client un fichier zip dans lequel il y aura notre interface web. on sera donc toujours en local. L'application sera également téléchargeable depuis le site vitrine. Aucune donnée de l'utilisateur ne voyagera sur internet.
