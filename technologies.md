@@ -1,16 +1,16 @@
 Nos technologies utilisées seront :
 
-### pour l'ampli :
+### Pour l'ampli :
 
 * un rasberry pie
 * un arduino
 
-### pour l'application mobile :
+### Pour l'application mobile :
 * du kotlin pour le développement
 
 Nous avons décider d'utiliser Kotlin car, Ils 'agit du langage le plus utilisé en développement android. 
 
-### pour le site Web :
+### Pour le site Web :
 
 * angular pour le Front-End
 * Express pour le Backend
