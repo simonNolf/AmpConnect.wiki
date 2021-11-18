@@ -1,16 +1,17 @@
 ## Sprint Planning Meeting Responsable : Simon
 
-Wassim : audio player, paramétrages Youtube, Dab, général
+audio player web(5)
+paramétrages Youtube(2)
+Paramétrage Dab(2)
+Paramétrage général(4)
 
-Simon : audio player android
+ US13 - audio player android(6)
 
-Saskia : maquettes android
+maquettes android(4)
 
-Nathan : volume arduino
+US 5 - volume arduino(3)
  
-Valentin : allumage et éteignage arduino
-
-Louis : /
+US 3 - allumage et éteignage arduino(3)
 
 ## Daily Scrum Meeting Responsable : 
 
