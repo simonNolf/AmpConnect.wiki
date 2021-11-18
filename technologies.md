@@ -8,7 +8,7 @@ Nos technologies utilisées seront :
 ### Pour l'application mobile :
 * Kotlin pour le développement
 
-Nous avons décider d'utiliser Kotlin car, Ils 'agit du langage le plus utilisé en développement android. 
+Nous avons décider d'utiliser Kotlin car, ils 'agit du langage le plus utilisé en développement android. 
 
 ### Pour le site Web :
 
