@@ -1,4 +1,4 @@
-![](https://github.com/simonNolf/AmpConnect/blob/main/images/architecture-Ampconnect.PNG)
+![](https://github.com/simonNolf/AmpConnect/blob/main/images/archi-Ampconnect.PNG)
 
 ## explications
 
