@@ -14,7 +14,7 @@
 
 **responsable : Bouhdid Wassim**
 
-# Daily Scrum Meeting  Responsable : tbd
+# Daily Scrum Meeting  Responsable : Valentin
 Nous avons communiquer via Discord tout au long du Sprint, Lorsque nous avions un problème, Nous demandions sur le serveur afin d'être éclairci sur certains points. Nous avons aussi pu faire une réunion hebdomadaire dans les logettes de l'Ephec. 
  
 # sprint Review  Responsable : Nolf Simon
