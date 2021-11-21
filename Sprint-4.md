@@ -20,4 +20,4 @@ Saskia : interface graphique et mise e forme du site vitrine
 
 ## Sprint review :
 
-## sprint retrospectif
+## sprint retrospectif :
