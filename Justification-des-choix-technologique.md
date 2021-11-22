@@ -5,7 +5,7 @@ Les différentes technologies n'ont pas été choisies sans considération. Voic
    ### Le raspberry Pi:
 Il a été choisi d'utiliser un raspberry pi pour trois raisons simples : son coût est relativement bas, ses performances sont suffisantes et surtout le micro-ordinateur embarque toutes les connectiques nécesaires au projet. Il comprend à la fois le wifi et l'ethernet, mais aussi et surtout une sortie audio analogique.
    ###  L'arduino :
-Le choix d'un arduino pour (prendre en charge?) différentes fonctionnalités électroniques nous a paru naturel. Grâce à son bas coût, sa flexibilité et sa basse consommation, l'arduino nous paraissait être l'outil parfait pour notre projet. De plus, il ne nécessitait pas de créer un circuit imprimé pour pouvoir être utilisé, ce qui facilite donc le développement.
+Le choix d'un arduino pour prendre en charge différentes fonctionnalités électroniques nous a paru naturel. Grâce à son bas coût, sa flexibilité et sa basse consommation, l'arduino nous paraissait être l'outil parfait pour notre projet. De plus, il ne nécessitait pas de créer un circuit imprimé pour pouvoir être utilisé, ce qui facilite donc le développement.
 
 ## Le Software 
 Nous avons choisi de créer 2 interfaces distinctes pour notre projet : une interface web et une application mobile. 
