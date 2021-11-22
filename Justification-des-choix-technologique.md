@@ -1,0 +1,1 @@
+Les Differentes technologie n'ont pas ete choisie sans consideration voici donc notre chemin de penssé
