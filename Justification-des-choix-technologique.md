@@ -13,13 +13,13 @@ nous avons choisi de crée 2 interface distincte pour notre projet une interface
 ### L'application 
 le choix du language Kotlin pour developer l'application nous a parut plus que naturel vu qu'il est nativment suporter par android et qu'il a une syntaxe entre le python (que tout les membres metrisent) et le Java (que beaucoup voulais apprendre). le language presente aussi beaucoup de point fort comme la gestion des null.
 
-###Le Web
-####le back end
+### Le Web
+#### le back end
 nous avons choisis de developer notre back end avec nodeJs et Express car ces technologie permettent une grande scalabilitée et son tres tres bien documentée en plus d'etre tres moderne de plus l'utilisation de typesrcipt permet des verification de type
 
 #### le front end
 le front end est pour ca part developer en angular car nous voulions aussi la robustesse du typescript et utiliser un framework moderne 
 l'objectif de ce projet etant aussi d'aprendre de nouvelle technologie et vu que nous avions tous deja travailer soit avec Vue soit React nous avons decider d'utiliser le framework de google affin d'ajouter une corde a notre arc
 
-####la DB
+#### la DB
 la db est une basse de donnée non relationelle qui tourne sous mongoDB nous n'avion pas besoin d'une base de donné relationel vu que le projet necesite de stoquer tres peu de donnée et qu'elle n'ont pas de lien entre elle. 
