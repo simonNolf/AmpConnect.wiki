@@ -3,9 +3,9 @@ Les Differentes technologie n'ont pas ete choisie sans consideration voici donc 
 
 ## Le hardware
    ### Le raspbery Pie:
-     Il a ete choisi d'utiliser un rasbpery pie pour 3 raison simple le cout est relativement bas les performance sont sifisante et surtout le micro ordinateur embarque toute les connectiques necesaire au projet. Il comprend a la fois le wifi et l'ethernet mais aussi et surtout une sortie audio analogique.
+Il a ete choisi d'utiliser un rasbpery pie pour 3 raison simple le cout est relativement bas les performance sont sifisante et surtout le micro ordinateur embarque toute les connectiques necesaire au projet. Il comprend a la fois le wifi et l'ethernet mais aussi et surtout une sortie audio analogique.
    ###  L'arduino :
-     Le choix d'un arduino pour des differentes fonctionalitée electronique nous a paru naturel grace a son bas coup ca flexibilitée et ca basse consomation l'arduino nous parraisait etre l'util parfait pour notre projet de plus il ne necesitait pas de crée un circuit imprimer pour pouvoir etre utiliser ce qui facilite donc le developement
+Le choix d'un arduino pour des differentes fonctionalitée electronique nous a paru naturel grace a son bas coup ca flexibilitée et ca basse consomation l'arduino nous parraisait etre l'util parfait pour notre projet de plus il ne necesitait pas de crée un circuit imprimer pour pouvoir etre utiliser ce qui facilite donc le developement
 
 ## Le Software 
 nous avons choisi de crée 2 interface distincte pour notre projet une interface web et une application mobile.
