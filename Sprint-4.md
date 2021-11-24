@@ -2,11 +2,13 @@
 
 Simon : Connexion à la DB
 
-Valentin : interface graphique du site, git Hub Action
+Valentin : git Hub Action
 
 Wassim : git hub Action (2) + envoie d'un stream audio depuis l'interface web (4)+ test unitaire et intégration (2)
 
-Saskia : interface graphique et mise e forme du site vitrine
+Saskia : interface graphique et mise en forme du site vitrine
+
+Nathan : Interface graphique et mise en forme du site vitrine
 
 ## Sprint meetings :
 
