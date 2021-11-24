@@ -1,1 +1,6 @@
-Nous n'avons pas de GDPR à mettre en place car, on fera télécharger à notre client un fichier zip dans lequel il y aura notre interface web. On sera donc toujours en local. L'application sera également téléchargeable depuis le site vitrine. Aucune donnée de l'utilisateur ne voyagera sur internet.
+Le RGPD (en français) est le "Règlement Général sur la Protection des Données" c'est un Règlement du Parlement européen relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données. Il est là pour renforcer et unifier cette protection pour les individus au sein de l'Union européenne. 
+
+Il nous est donc demandé d’intégrer si nécessaire dans notre projet ce Règlement qui est indispensable pour être conforme aux yeux de la loi.  
+
+Pour ce qui concerne notre projet, nous ne sommes pas concerné et n'avons donc pas à mettre cette dernière en place. En effet, l'utilisateur désirent utiliser notre solution téléchargera directement le fichier zip, dans le quel il y aura notre interface web, sur le site vitrine. Pas besoin donc de s'identifier. Ce qui fait aussi que tout ce passera en local du coté utilisateur. L'application mobile sera également téléchargeable depuis ce même site. 
+Ce qui fait que aucune donnée de l'utilisateur ne voyagera pas sur internet.  
