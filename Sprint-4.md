@@ -10,7 +10,9 @@ test unitaire et intégration (2)
 
 Interface graphique et mise en forme du site vitrine(4)
 
-## Sprint meetings :
+lecture youtube android (5)
+
+## Sprint meetings : 
 
 * samedi 14/11 : 
 
