@@ -2,5 +2,5 @@ Le RGPD (en français) est le "Règlement Général sur la Protection des Donné
 
 Il nous est donc demandé d’intégrer si nécessaire dans notre projet ce Règlement qui est indispensable pour être conforme aux yeux de la loi.  
 
-Pour ce qui concerne notre projet, nous ne sommes pas concerné et n'avons donc pas à mettre cette dernière en place. En effet, l'utilisateur désirent utiliser notre solution téléchargera directement le fichier zip, dans le quel il y aura notre interface web, sur le site vitrine. Pas besoin donc de s'identifier. Ce qui fait aussi que tout ce passera en local du coté utilisateur. L'application mobile sera également téléchargeable depuis ce même site. 
-Ce qui fait que aucune donnée de l'utilisateur ne voyagera pas sur internet.  
+Pour ce qui concerne notre projet, nous ne sommes pas concernés et n'avons donc pas à mettre ce dernier en place. En effet, l'utilisateur qui désire utiliser notre solution téléchargera directement le fichier zip, dans le quel il y aura notre interface web, sur le site vitrine. Pas besoin donc de s'identifier. Ce qui fait aussi que tout ce passera en local du côté utilisateur. L'application mobile sera également téléchargeable depuis ce même site. 
+Ce qui fait qu'aucune données de l'utilisateur voyagera sur internet.  
