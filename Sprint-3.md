@@ -24,7 +24,7 @@
 
 Les us concertants l'allumage de l’Arduino ainsi que la montée et baisse de volume ont été complétées mais seulement dans un simulateur. Nous avons reçu les arduinos vers la fin du sprint donc nous pouvons commencer à tester ce qui a été réalisé sur une breadbord et un ampli. Pour ce qui est de l’US de baisse et d'augmentation du son, nous sommes encore à la recherche d'un potentiomètre numérique.
 
-Les différentes interfaces web et le site vitrine sont terminées  et les différentes fonctionnalités y sont ajoutées petit à petit. ( formulaire de paramétrages, requête http, lecture de fichier audio e local )
+Les différentes interfaces web et le site vitrine sont terminées  et les différentes fonctionnalités y sont ajoutées petit à petit. ( formulaire de paramétrages, requête http, lecture de fichier audio local )
 
 ## Sprint Rétrospective Responsable : Louis
 
