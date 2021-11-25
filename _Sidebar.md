@@ -67,10 +67,10 @@
 
 ## 6. Technologies
 * [Technologies utilisées]
-* [Justification des technologie]
+* [Justification des technologies]
 
 [Technologies utilisées]: https://github.com/simonNolf/AmpliConnect/wiki/technologies
-[Justification des technologie]: https://github.com/simonNolf/AmpConnect/wiki/Justification-des-choix-technologique
+[Justification des technologies]: https://github.com/simonNolf/AmpConnect/wiki/Justification-des-choix-technologique
 
 ## 7. Architecture
 * [Construction du projet]
