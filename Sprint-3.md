@@ -20,12 +20,12 @@
 * 06/11 : présentation de l'avancement + travail en groupe + présentation des problèmes rencontrer pendant la semaine
 * 08/11 : préparation de la démonstration pour le lendemain ( 09/11)
 
-## sprint Review Responsable : Wassim
+## sprint Review Responsable : Nathan
 
-Les us concernants l'allumage de l'arduino ainsi que la montée et baisse de volume ont été complétées mais seulement dans un simultateur. Nous avons réçu les arduinos vers la fin du sprint donc nous pouvons commencer à tester ce qui a été réalisé sur une breadbord et un ampli. Pour ce qui est de l'us de baisse et d'augmentation du son, nous sommes encore à la recherche d'un potentiomètre numérique.
+Les us concertants l'allumage de l’Arduino ainsi que la montée et baisse de volume ont été complétées mais seulement dans un simulateur. Nous avons reçu les arduinos vers la fin du sprint donc nous pouvons commencer à tester ce qui a été réalisé sur une breadbord et un ampli. Pour ce qui est de l’US de baisse et d'augmentation du son, nous sommes encore à la recherche d'un potentiomètre numérique.
 
-Les différentes interfaces web et le site vitrine sont terminées  et les différentes fonctionnalités y sont ajoutées petit à petit. ( formulaire de paramétrages, requête http, lecturede fichier audio e local )
+Les différentes interfaces web et le site vitrine sont terminées  et les différentes fonctionnalités y sont ajoutées petit à petit. ( formulaire de paramétrages, requête http, lecture de fichier audio e local )
 
-## Sprint Rétrospective Responsable : Wassim
+## Sprint Rétrospective Responsable : Louis
 
-Ce sprint à été plutot mauvais dans l'ensemble. Le groupe manquais de travail d'équipe malgré les 4 meetings organisés. Nous devons nous ressaisir et mieux organisé notre travail de groupe.
+Ce sprint à été plutôt mauvais dans l'ensemble. Le groupe manquais de travail d'équipe malgré les 4 meetings organisés. Nous devons nous ressaisir et mieux organisé notre travail de groupe.
