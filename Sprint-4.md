@@ -1,14 +1,14 @@
 ## Sprint Planning Meeting Responsable : 
 
-Simon : Connexion à la DB
+Connexion à la DB (2)
 
-Valentin : git Hub Action
+git Hub Action(2)
 
-Wassim : git hub Action (2) + envoie d'un stream audio depuis l'interface web (4)+ test unitaire et intégration (2)
+envoie d'un stream audio depuis l'interface web (4)
 
-Saskia : interface graphique et mise en forme du site vitrine
+test unitaire et intégration (2)
 
-Nathan : Interface graphique et mise en forme du site vitrine
+Interface graphique et mise en forme du site vitrine(4)
 
 ## Sprint meetings :
 
