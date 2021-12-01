@@ -22,10 +22,13 @@ Le choix du langage Kotlin pour développer l'application nous a paru plus que n
 #### Le back end
 Nous avons choisi de développer notre back end avec NodeJs et Express car ces technologies permettent une grande scalabilité et sont très très bien documentées, en plus d'être très modernes. De plus, l'utilisation de Typesrcipt permet des vérifications de type. Nous aurions également pû travailler avec Flask ou Caravel mais nous voulions, par simplicité, travailler dans le même langage en front et en back end.
 ##### Node 
-[appli node]
+* application créée avec Node
 
-[appli node] :https://www.mobileappdaily.com/public/uploads/mad_4831e85bf0.png
-https://tsh.io/wp-content/uploads/2020/06/Stackoverflow-2019-survey_.png
+![application créée avec node](https://www.mobileappdaily.com/public/uploads/mad_4831e85bf0.png)
+
+* utilisation de node
+
+![](https://tsh.io/wp-content/uploads/2020/06/Stackoverflow-2019-survey_.png)
 
 #### Le front end
 Le front end est pour sa part développé en Angular car nous voulions utiliser un framework moderne et aussi profiter de la robustesse du typescript. 
