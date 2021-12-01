@@ -27,4 +27,4 @@ Le front end est pour sa part développé en Angular car nous voulions utiliser 
 L'objectif de ce projet étant aussi d'apprendre de nouvelles technologies et vu que nous avions tous déjà travaillé soit avec Vue soit avec  React, nous avons décidé d'utiliser le framework de Google. Ainsi nous ajoutons une corde à notre arc.
 
 #### La DB
-La DB est une base de données non-relationnelle qui tourne sous mongoDB. Nous n'avions pas besoin d'une base de données relationnelle car le projet nécessite de stocker très peu de données et que celles-ci n'ont aucun lien entre elles. D'autres gestionnaires de bases de données non-relationnelles existent, tels que CouchDB, CouchBase, Cassandra, HBase, Redis, Riak, ou encore Neo4J mais ils ne sont pas aussi bien documentés que mongoDB.
+La DB est une base de données non-relationnelle qui se trouvera en local dans un fichier JSON. On utilise un fichier JSON car on a apas besoin de beaucoup d'informations a enregistrer. afin d'optimiser les ressources de notre utilisateur nous avons donc décidé d'utiliser un fichier JSON afin de simuler une base de données locale.
