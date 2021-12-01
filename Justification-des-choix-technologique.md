@@ -30,6 +30,15 @@ Nous avons choisi de développer notre back end avec NodeJs et Express car ces t
 
 ![](https://tsh.io/wp-content/uploads/2020/06/Stackoverflow-2019-survey_.png)
 
+##### Express 
+
+* application utilisant express
+
+![](https://www.startechup.com/wp-content/uploads/Expressjs-What-it-is-used-for-and-when-where-to-use-it-for-your-enterprise-app-development.jpg)
+
+* utilisation d'Express
+
+![](https://blog.dyma.fr/content/images/2020/02/express.png)
 #### Le front end
 Le front end est pour sa part développé en Angular car nous voulions utiliser un framework moderne et aussi profiter de la robustesse du typescript. 
 L'objectif de ce projet étant aussi d'apprendre de nouvelles technologies et vu que nous avions tous déjà travaillé soit avec Vue soit avec  React, nous avons décidé d'utiliser le framework de Google. Ainsi nous ajoutons une corde à notre arc.
