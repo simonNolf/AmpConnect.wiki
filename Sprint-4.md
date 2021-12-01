@@ -23,5 +23,6 @@ lecture youtube android (5)
 * samedi 21/11 : 
 
 ## Sprint review :
+au vu de ce sprint, on a un peu reatrapé notre retar qu'on avait accumulé. Cependant, nous devons garder cette lancée afin de comblé notre retard et etre au même niveau que les autres groupe.
 
 ## sprint retrospectif :
