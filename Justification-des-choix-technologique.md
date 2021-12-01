@@ -43,5 +43,9 @@ Nous avons choisi de développer notre back end avec NodeJs et Express car ces t
 Le front end est pour sa part développé en Angular car nous voulions utiliser un framework moderne et aussi profiter de la robustesse du typescript. 
 L'objectif de ce projet étant aussi d'apprendre de nouvelles technologies et vu que nous avions tous déjà travaillé soit avec Vue soit avec  React, nous avons décidé d'utiliser le framework de Google. Ainsi nous ajoutons une corde à notre arc.
 
+* site créés avec Angular
+
+![](https://www.amarinfotech.com/wp-content/uploads/2018/04/Top-Websites-Developed-with-AngularJS.jpg)
+
 #### La DB
 La DB est une base de données non-relationnelle qui se trouvera en local dans un fichier JSON. On utilise un fichier JSON car on a apas besoin de beaucoup d'informations a enregistrer. afin d'optimiser les ressources de notre utilisateur nous avons donc décidé d'utiliser un fichier JSON afin de simuler une base de données locale.
