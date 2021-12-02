@@ -3,4 +3,4 @@ description différents utilisateurs;
 Un visiteur est une personne qui est capable d'accéder au pie
 
 ### Administrateur
-Un administrateur est une personne qui est capable de se connecter au Pie et également de modifié ses informations
+nous avons pas d'administrateur car, il n'y en a pas besoin étant donné qu'on a pas de base de données
