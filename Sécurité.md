@@ -1,1 +1,1 @@
-t'inquètes
+Pour ce qui est de la sécurité, nous allons généré une nouvelle clé youtube pour chaque utilisateur afin qu'elle sois personnelle a chaque utilisateur. 
