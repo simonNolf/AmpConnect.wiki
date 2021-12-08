@@ -1,7 +1,7 @@
 # Liens des User Story sur Notion
 
-## User Story n °1: Admin Deezer connection
-- [Admin Deezer connection](https://www.notion.so/US-1-Admin-Deezer-connection-d8104d20d3c44f67a5c4208762ca7f40)
+## User Story n °1: Web interface
+- [Admin Deezer connection](https://www.notion.so/ampconect/US-1-Web-Interface-3b48b180930b4d1796c44afc2a49c68c)
 
 ## User Story n °2: site web vitrine
 - [Site web vitrine](https://www.notion.so/US-2-site-web-vitrine-f8825cd82659418a94c13321056b7936)
@@ -16,7 +16,7 @@
 - [Volume Up / Down](https://www.notion.so/US-5-volume-up-down-99fea985b59445f2964885598d856beb)
 
 ## User Story n °6: Déconnexion app
-- [Déconnexion app](https://www.notion.so/US-6-d-connection-app-ccbbbb01f3cf4b709fbdc1d299471605)
+- [Déconnexion app](https://www.notion.so/ampconect/US-6-D-connexion-5c660de473cd4d21a547f7ae8d4ac8f1)
 
 ## User Story n °7: Spotify connect
 - [Spotify connect](https://www.notion.so/US-7-Spotify-connect-360a30c6709546df8374cf9fae609547)
