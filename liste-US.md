@@ -37,8 +37,10 @@
 ## User Story n °12: Multiroom support
 - En tant qu'utilisateur, je souhaite pouvoir diffuser de la musique sur plusieurs appareils en même temps afin de jouer ma musique à plusieurs endroits.
 
-## User Story n °13: 
-## User Story n °14: 
+## User Story n °13: Android local
+en tant qu'utilisateur, je souhaite pouvoir steamer ma musique qui se trouve sur mon appareil  afin de l'écouter a ma guise
+## User Story n °14: Android Youtube
+En tant qu'utilisateur, je souhaite pouvoir steamer de la musique depuis youtube afin de profiter lorsque j'en ai envie.
 
 ## User Story n °15: DLNA support
 - En tant qu'utilisateur, je dois pouvoir streamer de la musique au travers d'un flux DLNA.
