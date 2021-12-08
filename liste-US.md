@@ -39,6 +39,7 @@
 
 ## User Story n °13: Android local
 en tant qu'utilisateur, je souhaite pouvoir steamer ma musique qui se trouve sur mon appareil  afin de l'écouter a ma guise
+
 ## User Story n °14: Android Youtube
 En tant qu'utilisateur, je souhaite pouvoir steamer de la musique depuis youtube afin de profiter lorsque j'en ai envie.
 
