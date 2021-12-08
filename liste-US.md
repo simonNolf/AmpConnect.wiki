@@ -41,7 +41,13 @@
 en tant qu'utilisateur, je souhaite pouvoir steamer ma musique qui se trouve sur mon appareil  afin de l'écouter a ma guise
 
 ## User Story n °14: Android Youtube
-En tant qu'utilisateur, je souhaite pouvoir steamer de la musique depuis youtube afin de profiter lorsque j'en ai envie.
+En tant qu'utilisateur, je souhaite pouvoir steamer de la musique depuis YouTube afin de profiter lorsque j'en ai envie.
 
 ## User Story n °15: DLNA support
-- En tant qu'utilisateur, je dois pouvoir streamer de la musique au travers d'un flux DLNA.
+- En tant qu'utilisateur, je dois pouvoir steamer de la musique au travers d'un flux DLNA.
+
+## User Story n° 16 : Web Local
+- En tant qu'utilisateur, je souhaite pouvoir steamer de la musique qui se trouve sur mon ordinateur
+
+## User Story n°17 : page contact
+- En tant qu'utilisateur, je souhaite pouvoir contacter les fabriquant a tout moment afin de bénéficier d'aide si besoin
