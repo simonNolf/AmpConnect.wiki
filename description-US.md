@@ -1,5 +1,26 @@
 # Description des User Story
 
+## UIser Story n°1: structure interface web
+###Description
+```
+- En tant qu'utilisateur
+- je souhaite avoir une interface web
+- afin d'interagir avec mon AmpConnect
+```
+### Technical Tasks
+- [] créer le site
+- [] création de la maquette
+- [] création des différent composants du site
+- [] routage des différent composants
+
+### critères de validation
+l'interface web dois s'afficher lorsque l'on navigue sur l'ip de l'AmpConnect
+
+### estimation de la durée
+10h
+valeur : élevé
+
+
 ## User Story n °2: site web vitrine
 ### Description
 ```
@@ -17,6 +38,10 @@
 
 ### critères de validation
 je sais accéder à la page de présentation et y naviguer grâce aux liens à travers les différentes pages. j'y trouve de la documentation claire, je sais prendre connaissance de toutes les fonctionnalités du prduit AmpConnect.
+
+### estimation de la durée
+10h
+valeur : basse
 
 ## User Story n°3 : Alimentation Ampli On-Off
 ### Description
@@ -49,6 +74,14 @@ Tache moyenne
 
 ### Maquette
 <a href="https://ibb.co/sbDGNJP"><img src="https://i.ibb.co/bQyZCR3/sch-ma.png" alt="sch-ma" border="0"></a>
+
+## User Story n°4 : Android App
+###Description
+```
+- En tant qu'utilisateur
+- je souhiate avoir une interface android
+- afin de pouvoir gérer mon ampConnct deuis mon gsm
+```
 
 ## User Story n°5 : Ampli volume UP / DOWN
 ### Description
