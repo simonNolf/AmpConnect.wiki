@@ -228,12 +228,15 @@ valeur : bas
 ### Technical Task
 - [] voir les périphérique disponible
 - [] dire au autres périphériques qui est le 'maitre'
-- [] dire au périphériue maitre qui sont les 'esclaves'
+- [] dire au périphérique maitre qui sont les 'esclaves'
 
 ### critères de validation
-
+- [] je sais steamer sur plusieurs appareils en même temps 
 
 ### estimation de la durée
+15h
+valeur : bas
+
 ## User Story n °13: Android local
 ``` 
 - En tant qu'utilisateur,
@@ -242,12 +245,15 @@ valeur : bas
 ```
 
 ### Technical Task
-
+- [] steamer de la musique qui se trouve sur mon gsm
+- [] choisir la musique que je stream
 
 ### critères de validation
-
+- [] je sais streamer de la musique locale depuis mon gsm
 
 ### estimation de la durée
+15h
+valeur : important
 
 ## User Story n °14: Android YouTube
 ```
@@ -256,13 +262,17 @@ valeur : bas
 - afin de profiter lorsque j'en ai envie.
 ```
 ### Technical Task
-
+- [] chercher la musique
+- [] avoir un champ de recherche
+- [] savoir lancer la musique sur youtube
 
 ### critères de validation
-
+- [] je sais streamer de la musique depuis youtube
+- [] je sais chercher de la musique sur youtube
 
 ### estimation de la durée
-
+20h
+valeur : important
 
 ## User Story n °15: DLNA support
 ```
@@ -272,13 +282,15 @@ valeur : bas
 ```
 
 ### Technical Task
-
+- [] s'informer sur le plugin
+- [] l'implémenter
 
 ### critères de validation
-
+- [] vérifier que le DLNA fonctionne
 
 ### estimation de la durée
-
+15h
+valeur : bas
 
 ## User Story n° 16 : Web Local
 ```
@@ -288,13 +300,17 @@ valeur : bas
 ```
 
 ### Technical Task
-
+- [] créer le formulaire pour upload la musique
+- [] lier a la db
+- [] supprimer le fichier de la db après la lecture
 
 ### critères de validation
-
+- [] le sais écouter une musique depuis l'interface web
+- [] le fichier se supprim de la db a la fin de la musique
 
 ### estimation de la durée
-
+10h
+valeur : important
 ## User Story n°17 : page contact
 ```
 - En tant qu'utilisateur,
@@ -303,9 +319,12 @@ valeur : bas
 ```
 
 ### Technical Task
-
+- [] réer la page
+- [] accéder a la page
 
 ### critères de validation
-
+- [] je sais accéder a la page de contact
 
 ### estimation de la durée
+5h
+valeur : moyen
