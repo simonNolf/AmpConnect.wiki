@@ -8,10 +8,10 @@
 - afin d'interagir avec mon AmpConnect
 ```
 ### Technical Tasks
-- [] créer le site
-- [] création de la maquette
-- [] création des différent composants du site
-- [] routage des différent composants
+- créer le site
+- création de la maquette
+- création des différent composants du site
+- routage des différent composants
 
 ### critères de validation
 l'interface web dois s'afficher lorsque l'on navigue sur l'ip de l'AmpConnect
@@ -29,12 +29,12 @@ valeur : élevé
 - Afin d'y retrouver les différentes informations relatives au produit AmpConnect
 ```
 ### Technical Tasks
-- [] créer la page vitrine
-- [] ajouter la description du produit sur la page web
-- [] ajouter des image du produit sur la page web
-- [] héberger le site sur internet
-- [] obtenir les certificats SSL et https
-- [] mettre en place le référencement du site
+- créer la page vitrine
+- ajouter la description du produit sur la page web
+- ajouter des image du produit sur la page web
+- héberger le site sur internet
+- obtenir les certificats SSL et https
+- mettre en place le référencement du site
 
 ### critères de validation
 je sais accéder à la page de présentation et y naviguer grâce aux liens à travers les différentes pages. j'y trouve de la documentation claire, je sais prendre connaissance de toutes les fonctionnalités du prduit AmpConnect.
@@ -51,17 +51,11 @@ valeur : basse
 - Afin de pouvoir écouter ma musique
 ```
 
-Afin de pourvoir jouer un son sur l'ampli , celui-ci doit être allumable depuis l'interface WEB.
-
-Pour ce faire, il faut connecter un Arduino à l'alimentation d'un ampli.
-
-Cet Arduino communique avec un Raspberry afin d'obtenir une connexion a l'API.
-
 ### Technical Task
 
-- [ ] Lier l'ampli à l'Arduino
-- [ ] faire communiquer l'Arduino au Raspberry
-- [ ] Coder l'Arduino afin de gérer un interrupteur permettant la mise sous tension de l'ampli
+- Lier l'ampli à l'Arduino
+- faire communiquer l'Arduino au Raspberry
+- Coder l'Arduino afin de gérer un interrupteur permettant la mise sous tension de l'ampli
 
 ### Estimation de la durée
 Tache moyenne
@@ -69,8 +63,8 @@ Tache moyenne
 
 ### Critère d'acceptation
 
-- [ ] L'ampli est allumable à distance
-- [ ] L'ampli est éteignable à distance
+- L'ampli est allumable à distance
+- L'ampli est éteignable à distance
 
 ### Maquette
 <a href="https://ibb.co/sbDGNJP"><img src="https://i.ibb.co/bQyZCR3/sch-ma.png" alt="sch-ma" border="0"></a>
@@ -84,9 +78,9 @@ Tache moyenne
 ```
 
 ### Technical Task
-- [ ] créer la barre de navigation
-- [] créer les différentes pages
-- [] lier les différentes pages
+- créer la barre de navigation
+- créer les différentes pages
+- lier les différentes pages
 
 ### estimation de la durée
 10h
@@ -106,12 +100,12 @@ valeur : important
 
 ### Technical Task
 
-- [ ] Lier l'ampli à l'Arduino
-- [ ] faire communiquer l'Arduino au Raspberry
-- [ ] Coder l'Arduino afin d' augmenter ou de diminuer le volume de l'ampli
-- [ ] Contrôler le volume de l'ampli depuis l'interface mobile
-- [ ] Contrôler le volume de l'ampli depuis l'interface web
-- [ ] Ajouter un retour après chaque modifications de volume pour valider la réception de l'information par l'arduino
+- Lier l'ampli à l'Arduino
+- faire communiquer l'Arduino au Raspberry
+- Coder l'Arduino afin d' augmenter ou de diminuer le volume de l'ampli
+- Contrôler le volume de l'ampli depuis l'interface mobile
+- Contrôler le volume de l'ampli depuis l'interface web
+- Ajouter un retour après chaque modifications de volume pour valider la réception de l'information par l'arduino
 
 ### Estimation de la durée
 Tache moyenne
@@ -119,8 +113,8 @@ Tache moyenne
 
 ### Critère d'acceptation
 
-- [ ] Le son augmente à distance en appuyant sur le bouton de l'interface web / mobile
-- [ ] Le son diminue à distance en appuyant sur le bouton de l'interface web / mobile
+- Le son augmente à distance en appuyant sur le bouton de l'interface web / mobile
+- Le son diminue à distance en appuyant sur le bouton de l'interface web / mobile
 
 ### Maquette
 <a href="https://ibb.co/sbDGNJP"><img src="https://i.ibb.co/bQyZCR3/sch-ma.png" alt="sch-ma" border="0"></a>
@@ -133,13 +127,13 @@ Tache moyenne
 ```
 
 ### Technical Task
-- [] s'informer sur l'API Youtube
-- [] récupérer les vidéo depuis l'API YouTube
-- [] lancer les vidéo dans l'application
+- s'informer sur l'API Youtube
+- récupérer les vidéo depuis l'API YouTube
+- lancer les vidéo dans l'application
 
 
 ### critères de validation
-- [] obtenir une liste de vidéo et savoir les lire
+- obtenir une liste de vidéo et savoir les lire
 
 ### estimation de la durée
 15h
@@ -153,13 +147,13 @@ valeur : moyen
 ```
 
 ### Technical Task
-- [] s'informer sur le DAB+
-- [] l'implémenter
-- [] récupérer le signal
-- [] envoyer le sifgnal sur le pie
+- s'informer sur le DAB+
+- l'implémenter
+- récupérer le signal
+- envoyer le sifgnal sur le pie
 
 ### critères de validation
-- [] j'arrive a écouter du flux provenant du DAB+
+- j'arrive a écouter du flux provenant du DAB+
 
 ### estimation de la durée
 20h
@@ -173,10 +167,10 @@ valeur : bas
 ```
 
 ### Technical Task
-- [] choisir l'output
+- choisir l'output
 
 ### critères de validation
--[] je sais choisir sur quel output je sort le son
+- je sais choisir sur quel output je sort le son
 
 ### estimation de la durée
 15h
@@ -190,10 +184,10 @@ valeur : bas
 ```
 
 ### Technical Task
-- [] je sais voir quels appareils sont disponibles
+- je sais voir quels appareils sont disponibles
 
 ### critères de validation
-- [] je sais choisir mon périphérique de sortie
+- je sais choisir mon périphérique de sortie
 
 ### estimation de la durée
 10h
@@ -207,12 +201,12 @@ valeur : bas
 ```
 
 ### Technical Task
-- [] s'informer sur le module
-- [] l'implémenter
-- [] permettre l'auto-déclenchement
+- s'informer sur le module
+- l'implémenter
+- permettre l'auto-déclenchement
 
 ### critères de validation
-- [] lorsque je parle mon interface le reconnait
+- lorsque je parle mon interface le reconnait
 
 ### estimation de la durée
 20h
@@ -226,12 +220,12 @@ valeur : bas
 ```
 
 ### Technical Task
-- [] voir les périphérique disponible
-- [] dire au autres périphériques qui est le 'maitre'
-- [] dire au périphérique maitre qui sont les 'esclaves'
+- voir les périphérique disponible
+- dire au autres périphériques qui est le 'maitre'
+- dire au périphérique maitre qui sont les 'esclaves'
 
 ### critères de validation
-- [] je sais steamer sur plusieurs appareils en même temps 
+- je sais steamer sur plusieurs appareils en même temps 
 
 ### estimation de la durée
 15h
@@ -245,11 +239,11 @@ valeur : bas
 ```
 
 ### Technical Task
-- [] steamer de la musique qui se trouve sur mon gsm
-- [] choisir la musique que je stream
+- steamer de la musique qui se trouve sur mon gsm
+- choisir la musique que je stream
 
 ### critères de validation
-- [] je sais streamer de la musique locale depuis mon gsm
+- je sais streamer de la musique locale depuis mon gsm
 
 ### estimation de la durée
 15h
@@ -262,13 +256,13 @@ valeur : important
 - afin de profiter lorsque j'en ai envie.
 ```
 ### Technical Task
-- [] chercher la musique
-- [] avoir un champ de recherche
-- [] savoir lancer la musique sur youtube
+- chercher la musique
+- avoir un champ de recherche
+- savoir lancer la musique sur youtube
 
 ### critères de validation
-- [] je sais streamer de la musique depuis youtube
-- [] je sais chercher de la musique sur youtube
+- je sais streamer de la musique depuis youtube
+- je sais chercher de la musique sur youtube
 
 ### estimation de la durée
 20h
@@ -282,11 +276,11 @@ valeur : important
 ```
 
 ### Technical Task
-- [] s'informer sur le plugin
-- [] l'implémenter
+- s'informer sur le plugin
+- l'implémenter
 
 ### critères de validation
-- [] vérifier que le DLNA fonctionne
+- vérifier que le DLNA fonctionne
 
 ### estimation de la durée
 15h
@@ -300,13 +294,13 @@ valeur : bas
 ```
 
 ### Technical Task
-- [] créer le formulaire pour upload la musique
-- [] lier a la db
-- [] supprimer le fichier de la db après la lecture
+- créer le formulaire pour upload la musique
+- lier a la db
+- supprimer le fichier de la db après la lecture
 
 ### critères de validation
-- [] le sais écouter une musique depuis l'interface web
-- [] le fichier se supprim de la db a la fin de la musique
+- le sais écouter une musique depuis l'interface web
+- le fichier se supprim de la db a la fin de la musique
 
 ### estimation de la durée
 10h
@@ -319,11 +313,11 @@ valeur : important
 ```
 
 ### Technical Task
-- [] réer la page
-- [] accéder a la page
+- créer la page
+- accéder a la page
 
 ### critères de validation
-- [] je sais accéder a la page de contact
+- je sais accéder a la page de contact
 
 ### estimation de la durée
 5h
