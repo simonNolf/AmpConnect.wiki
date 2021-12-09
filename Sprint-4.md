@@ -22,7 +22,7 @@ lecture youtube android (5)
 
 * samedi 21/11 : 
 
-## Sprint review :Valentin
+## Sprint review : Valentin
 Nous avons pu commencer les US concernant le streaming audio en passant par l'application mobile ainsi que par le site web mais nous avons encore rencontré certains problèmes concernant ceux-ci.
 Un des problèmes rencontré est que le streaming audio n'est pas faisable en wifi avec l'API YouTube que nous utilisons. Nous devrions donc créer notre propre API ou utiliser le Bluetooth à la place du wifi.
 
