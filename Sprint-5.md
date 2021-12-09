@@ -2,6 +2,6 @@
 
 ## Sprint meetings : Saskia
 
-## Sprint review :Louis
+## Sprint review : Louis
 
 ## sprint retrospectif : Nathan
