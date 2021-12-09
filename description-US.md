@@ -1,7 +1,7 @@
 # Description des User Story
 
-## UIser Story n°1: structure interface web
-###Description
+## User Story n°1: structure interface web
+### Description
 ```
 - En tant qu'utilisateur
 - je souhaite avoir une interface web
@@ -125,4 +125,187 @@ Tache moyenne
 ### Maquette
 <a href="https://ibb.co/sbDGNJP"><img src="https://i.ibb.co/bQyZCR3/sch-ma.png" alt="sch-ma" border="0"></a>
 
-## User Story n°6 : 
+## User Story n °7: YouTube Links
+```
+- En tant qu'utilisateur,
+- je dois pouvoir steamer de la musique via un lien YouTube.
+- afin d'en profiter comme je le souhaite
+```
+
+### Technical Task
+- [] s'informer sur l'API Youtube
+- [] récupérer les vidéo depuis l'API YouTube
+- [] lancer les vidéo dans l'application
+
+
+### critères de validation
+- [] obtenir une liste de vidéo et savoir les lire
+
+### estimation de la durée
+15h
+valeur : moyen
+
+## User Story n °8: DAB+ support
+```
+- En tant qu'utilisateur,
+- je dois pouvoir écouter la radio en DAB+
+- afin d'en profiter lorsque je le désire
+```
+
+### Technical Task
+- [] s'informer sur le DAB+
+- [] l'implémenter
+- [] récupérer le signal
+- [] envoyer le sifgnal sur le pie
+
+### critères de validation
+- [] j'arrive a écouter du flux provenant du DAB+
+
+### estimation de la durée
+20h
+valeur : bas
+
+## User Story n °9: Output sélection
+```
+- En tant qu'administrateur,
+- je souhaite pouvoir sélectionner la sortie que je veux utiliser
+- afin d'utiliser la sortie voulue.
+```
+
+### Technical Task
+- [] choisir l'output
+
+### critères de validation
+-[] je sais choisir sur quel output je sort le son
+
+### estimation de la durée
+15h
+valeur : bas
+
+## User Story n °10: Auto discoverabilité
+```
+- En tant qu'utilisateur,
+- je souhaite que les différents AmpConnect sur mon réseau apparaissent sans configuration sur mon dashboard
+- afin de pouvoir sélectionner celui que je veux utiliser.
+```
+
+### Technical Task
+- [] je sais voir quels appareils sont disponibles
+
+### critères de validation
+- [] je sais choisir mon périphérique de sortie
+
+### estimation de la durée
+10h
+valeur : bas
+
+## User Story n °11: Déclenchement reconnaissance vocale
+```
+- En tant qu'utilisateur,
+- je dois pouvoir déclencher avec la voix la reconnaissance vocale
+- afin de contrôler le Raspberry au moyen de ma voix.
+```
+
+### Technical Task
+- [] s'informer sur le module
+- [] l'implémenter
+- [] permettre l'auto-déclenchement
+
+### critères de validation
+- [] lorsque je parle mon interface le reconnait
+
+### estimation de la durée
+20h
+valeur : bas
+
+## User Story n °12: Multiroom support
+```
+- En tant qu'utilisateur,
+- je souhaite pouvoir diffuser de la musique sur plusieurs appareils en même temps
+- afin de jouer ma musique à plusieurs endroits.
+```
+
+### Technical Task
+- [] voir les périphérique disponible
+- [] dire au autres périphériques qui est le 'maitre'
+- [] dire au périphériue maitre qui sont les 'esclaves'
+
+### critères de validation
+
+
+### estimation de la durée
+## User Story n °13: Android local
+``` 
+- En tant qu'utilisateur,
+- je souhaite pouvoir steamer ma musique qui se trouve sur mon appareil
+- afin de l'écouter à ma guise
+```
+
+### Technical Task
+
+
+### critères de validation
+
+
+### estimation de la durée
+
+## User Story n °14: Android YouTube
+```
+- En tant qu'utilisateur,
+- je souhaite pouvoir steamer de la musique depuis YouTube
+- afin de profiter lorsque j'en ai envie.
+```
+### Technical Task
+
+
+### critères de validation
+
+
+### estimation de la durée
+
+
+## User Story n °15: DLNA support
+```
+- En tant qu'utilisateur,
+- je dois pouvoir steamer de la musique au travers d'un flux DLNA
+- afin d'accéder a mon AmpConnect
+```
+
+### Technical Task
+
+
+### critères de validation
+
+
+### estimation de la durée
+
+
+## User Story n° 16 : Web Local
+```
+- En tant qu'utilisateur,
+- je souhaite pouvoir steamer de la musique qui se trouve sur mon ordinateur
+- afin de pouvoir la steamer
+```
+
+### Technical Task
+
+
+### critères de validation
+
+
+### estimation de la durée
+
+## User Story n°17 : page contact
+```
+- En tant qu'utilisateur,
+- je souhaite pouvoir contacter les fabriquant a tout moment
+- afin de bénéficier d'aide si besoin
+```
+
+### Technical Task
+
+
+### critères de validation
+
+
+### estimation de la durée
