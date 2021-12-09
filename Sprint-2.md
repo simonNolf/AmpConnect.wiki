@@ -1,4 +1,4 @@
-# Sprint Planning Meeting Responsable : 
+# Sprint Planning Meeting Responsable : Louis
 
 * Wassim : Le développement de la structure frontend des deux sites continue suite à la création des maquettes par Saskia ( us : 1 + 2 ) 
 
