@@ -1,7 +1,7 @@
-## Sprint Planning Meeting Responsable : 
+## Sprint Planning Meeting Responsable : Wassim
 
-## Sprint meetings : 
+## Sprint meetings : Saskia
 
-## Sprint review :
+## Sprint review :Louis
 
-## sprint retrospectif :
+## sprint retrospectif : Nathan
