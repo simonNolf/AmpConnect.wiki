@@ -1,1 +1,1 @@
-dz
+Nous n'utilsons pas de DB, on utilise un fichier JSON à la place car nous n'avons pas beaucoup de données à stocker
