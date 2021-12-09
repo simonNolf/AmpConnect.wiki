@@ -14,7 +14,7 @@ Saskia : Maquette de l'application mobile (3)
 Sébastien : 
 
 
-# Daily Scrum Meeting  Responsable : Simon
+# Daily Scrum Meeting  Responsable : Nathan
 Nous avons communiquer via Discord tout au long du Sprint, Lorsque nous avions un problème, Nous demandions sur le serveur Discord afin d'être éclairci sur certains points. 
 
 # sprint Review  Responsable : Saskia
