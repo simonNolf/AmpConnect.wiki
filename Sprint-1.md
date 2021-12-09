@@ -17,7 +17,7 @@ Sébastien :
 # Daily Scrum Meeting  Responsable : Simon
 Nous avons communiquer via Discord tout au long du Sprint, Lorsque nous avions un problème, Nous demandions sur le serveur Discord afin d'être éclairci sur certains points. 
 
-# sprint Review  Responsable : 
+# sprint Review  Responsable : Saskia
 La démo devait être OK, mais nous avons subi un problème de discoverabilité qui fais que nous n'arrivions pas à jouer de la musique durant la démo or, cela fonctionnait lorsque nous avons tester de notre côté. A part cela, le client est content de l'avancement du projet.
 
 
