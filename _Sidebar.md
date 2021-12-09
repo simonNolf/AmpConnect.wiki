@@ -57,13 +57,16 @@
 * [Sprint 2]
 * [Sprint 3]
 * [Sprint 4]
-
+* [Sprint 5]
+* [Sprint final]
 
 [Suivi d'avancement]: https://ephec.sharepoint.com/:x:/s/Projetdintgration2021Etudiants-Groupe02-ampliconnect/EcsHLdRdrfxAobawKoM2D1ABjDFusZ2-XJN5FaIolxSXKg?e=V4X5ga
 [Sprint 1]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-1
 [Sprint 2]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-2
 [Sprint 3]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-3
 [Sprint 4]: https://github.com/simonNolf/AmpConnect/wiki/Sprint-4
+[Sprint 5]:
+[Sprint final]: https://github.com/simonNolf/AmpConnect/wiki/sprint-final
 
 ## 6. Technologies
 * [Technologies utilisées]
