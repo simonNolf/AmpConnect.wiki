@@ -83,19 +83,26 @@ Tache moyenne
 - afin de pouvoir gérer mon ampConnct deuis mon gsm
 ```
 
+### Technical Task
+- [ ] créer la barre de navigation
+- [] créer les différentes pages
+- [] lier les différentes pages
+
+### estimation de la durée
+10h
+valeur : important
+
+### critère d'acceptation
+- l'appli s'affiche correctement
+- la navigation se fait de manière intuitive
+
 ## User Story n°5 : Ampli volume UP / DOWN
 ### Description
 ```
-- En tant qu' utilisateur Invité ou Administrateur
+- En tant qu' utilisateur,
 - Je souhaite pouvoir modifier le volume de l'amplificateur depuis l'interface web ou mobile
 - Afin de pouvoir écouter la musique comme je le souhaite
 ```
-
-Afin de pourvoir augmenter ou diminuer le volume sur l'ampli , le volume doit être modifiable depuis l'interface WEB.
-
-Pour ce faire, il faut connecter un Arduino à l'alimentation d'un ampli.
-
-Cet Arduino communique avec un Raspberry afin d'obtenir une connexion a l'API.
 
 ### Technical Task
 
@@ -117,3 +124,5 @@ Tache moyenne
 
 ### Maquette
 <a href="https://ibb.co/sbDGNJP"><img src="https://i.ibb.co/bQyZCR3/sch-ma.png" alt="sch-ma" border="0"></a>
+
+## User Story n°6 : 
