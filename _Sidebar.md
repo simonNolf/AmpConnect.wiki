@@ -86,7 +86,7 @@
 
 [Solutions existantes]: https://github.com/simonNolf/AmpliConnect/wiki/solution
 [Bonnes pratique et Linter]: https://github.com/simonNolf/AmpConnect/wiki/Bonnes-pratiques-et-Linter
-[Structure du Backend]: https://github.com/simonNolf/AmpConnect/wiki/Backend
+[Structure du Backend]: https://github.com/simonNolf/AmpConnect/wiki/Structure-du-Backend
 [Conception de la DB]: https://github.com/simonNolf/AmpConnect/wiki/Base-de-donn%C3%A9e
 [Présentation de l'API]: https://github.com/simonNolf/AmpConnect/wiki/API
 [Fonctionnement intéressant]: https://github.com/simonNolf/AmpConnect/wiki/Fonctionnement-int%C3%A9ressant
