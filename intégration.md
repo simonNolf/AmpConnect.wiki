@@ -5,11 +5,11 @@ Le site vitrine a pour seul objectif de fournir une jolie interface pour les nou
 # Infrastrucutre reseau :
 Notre Interface web est hebergée par le raspbery et communique avec le serveur via le reseau local( le back end etant heberger par le pi) tt comme l'application. Le Site vitrine quand a lui est hebergé sur le serveur de Louis De Wilde. Nous avons aussi un ESP8268 qui est connecter au reseau local et communique avec le pi viu ce dernier 
 
-#Securité :
+# Securité :
 Vu que nos systemen principaux foncione tous via un reseau local nous n'avons pas vraiment de gros aspect de securité et vu que le systeme en general n'utilise pas de donnée il ny a rien qui pourais etre contourner de maniere malicieuse.
 Pour ce qui est du site vitrine il dois etre heberger en https.
 
-#Methodologie:
+# Methodologie:
 
 Durant ce projet, nous avons suivi la méthodologie Scrum. En effet, nous avons fait 5 sprints de 2 semaines . Pour chaque sprint, un nouveau Scrum Master sera choisi.
 
