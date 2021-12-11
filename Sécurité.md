@@ -1,1 +1,1 @@
-Pour ce qui est de la sécurité, nous allons généré une nouvelle clé youtube pour chaque utilisateur afin qu'elle sois personnelle a chaque utilisateur. 
+Pour ce qui est de la sécurité, nous allons générer une nouvelle clé YouTube pour chaque utilisateur afin qu'elle sois personnelle à chaque utilisateur. 
