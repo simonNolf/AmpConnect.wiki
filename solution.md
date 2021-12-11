@@ -1,1 +1,2 @@
-Alexa, google home sont 2 alternatives a notre produit. Ils disposent également d'une interface mobile pour savoir le contrôler.
+Alexa ainsi que Google home sont 2 alternatives à notre produit. Ils disposent également d'une interface mobile pour savoir le contrôler.
+Ils font tout ce que nous souhaitons réaliser au moyen de notre projet. cependant, ils sont payants alors que notre projet sera opensource.
