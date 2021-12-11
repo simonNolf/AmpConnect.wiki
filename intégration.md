@@ -13,5 +13,5 @@ Pour ce qui est du site vitrine il dois etre heberger en https.
 
 Durant ce projet, nous avons suivi la méthodologie Scrum. En effet, nous avons fait 5 sprints de 2 semaines . Pour chaque sprint, un nouveau Scrum Master sera choisi.
 
-#Electronique
+# Electronique
 En terme hardware nous utilisont un raspbery pie 3B+ ou 4B (les 2 sont equivalent pour notre projet) nous avons aussi adruino(ESP8266) qui controle un potentiomettre controlable numeriquement (X9C103S de renesas) et un relais qui sont brancher dans l'ampli que l'on souhaite controler
