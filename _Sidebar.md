@@ -79,11 +79,13 @@
 * [Solutions existantes]
 * [Bonnes pratique et Linter]
 * [Structure du Backend]
+* [Structure du Frontend]
 * [Conception de la DB]
 * [Présentation de l'API]
 * [Fonctionnement intéressant]
 * [SCHEMA]
 
+[Structure du Frontend]:https://github.com/simonNolf/AmpConnect/wiki/Structure-du-Frontend
 [Solutions existantes]: https://github.com/simonNolf/AmpliConnect/wiki/solution
 [Bonnes pratique et Linter]: https://github.com/simonNolf/AmpConnect/wiki/Bonnes-pratiques-et-Linter
 [Structure du Backend]: https://github.com/simonNolf/AmpConnect/wiki/Structure-du-Backend
