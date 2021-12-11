@@ -24,16 +24,14 @@ src/
     └─ server.ts
 ```
 
-bin/:
+dist/: 
 
-config/: 
+log/:
 
-public/: 
+ressources/: 
 
 src/: 
 
-templates/: 
+routes/: 
 
-var/: 
-
-vendor/: 
+test/:
