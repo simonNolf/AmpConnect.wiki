@@ -76,7 +76,6 @@
 [Justification des technologies]: https://github.com/simonNolf/AmpConnect/wiki/Justification-des-choix-technologique
 
 ## 7. Architecture
-* [Construction du projet]
 * [Solutions existantes]
 * [Bonnes pratique et Linter]
 * [Structure du Backend]
@@ -85,7 +84,6 @@
 * [Fonctionnement intéressant]
 * [SCHEMA]
 
-[Construction du projet]: https://github.com/simonNolf/AmpConnect/wiki/Construction-de-Projet
 [Solutions existantes]: https://github.com/simonNolf/AmpliConnect/wiki/solution
 [Bonnes pratique et Linter]: https://github.com/simonNolf/AmpConnect/wiki/Bonnes-pratiques-et-Linter
 [Structure du Backend]: https://github.com/simonNolf/AmpConnect/wiki/Backend
