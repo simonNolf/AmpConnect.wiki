@@ -1,4 +1,4 @@
-notre backend du coté de nos deux site ( site vitrine et interface web) est structuré de la même manière.
+Le backend du côté de nos deux sites ( site vitrine et interface web) est structuré de la même manière.
 
 ```
 .idea/
