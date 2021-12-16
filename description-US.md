@@ -257,12 +257,10 @@ valeur : important
 ```
 ### Technical Task
 - chercher la musique
-- avoir un champ de recherche
 - savoir lancer la musique sur youtube
 
 ### critères de validation
 - je sais streamer de la musique depuis youtube
-- je sais chercher de la musique sur youtube
 
 ### estimation de la durée
 20h
