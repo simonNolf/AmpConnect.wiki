@@ -320,3 +320,21 @@ valeur : important
 ### estimation de la durée
 5h
 valeur : moyen
+
+## User Story n °18: Android YouTube Search
+```
+- En tant qu'utilisateur,
+- je souhaite pouvoir rechercher une musique sur youtube depuis l'app
+- afin de profiter lorsque j'en ai envie.
+```
+### Technical Task
+- chercher la musique
+- savoir lancer cette la musique sur youtube
+
+### critères de validation
+- La recherche affiche les vidéo voulue
+- La recherche récupécifique
+
+### estimation de la durée
+10h
+valeur : Moyenne
