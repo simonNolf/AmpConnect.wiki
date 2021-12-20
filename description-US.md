@@ -88,7 +88,8 @@ valeur : important
 
 ### critère d'acceptation
 - l'appli s'affiche correctement
-- la navigation se fait de manière intuitive
+- la navigation est ergonomique
+- le menu est facile à comprendre
 
 ## User Story n°5 : Ampli volume UP / DOWN
 ### Description
