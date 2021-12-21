@@ -1,6 +1,6 @@
 ## Sprint Planning Meeting Responsable : Wassim
 
-Interface graphique et mise en forme du site vitrine(4)
+Interface graphique et mise en forme du site vitrine (4)
 
 lecture youtube android (5)
 
