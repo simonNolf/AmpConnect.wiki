@@ -20,6 +20,6 @@ lecteur local android (5)
 
 ## sprint retrospectif : Nathan
  
-Le sprint c'est avérer exigent au niveau du temps, celui-ci étant limité à l'approche de la deadline pour le projet de traitement de signaux.
-De bonne avancée on tout de même été effectuer. L'application Android à évoluer afin de devenir fonctionnel via une recherche automatique et la recherche ciblée est lancée.
+Le sprint c'est avéré exigent au niveau du temps, celui-ci étant limité à l'approche de la deadline pour le projet de traitement de signaux.
+De bonnes avancées ons tout de même été effectuées. L'application Android a évoluée afin de devenir fonctionnelle via une recherche automatique et la recherche ciblée est lancée.
 
