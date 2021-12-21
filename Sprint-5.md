@@ -9,3 +9,4 @@ lecture youtube android (5)
 ## Sprint review : Louis
 
 ## sprint retrospectif : Nathan
+Ce sprint a été chamboulé par un projet de traitement de signales et données qui nous à pris pas mal de temps en fin de début (ou fin je sais plus ) de sprint 
