@@ -8,13 +8,13 @@ lecteur local android (5)
 
 ## Sprint meetings : Saskia
 
-* samedi 6/12 : Rétrospective des fonctionnalité acquise 
+* samedi 27/11 : Rétrospective des fonctionnalité acquise 
 
-* mardi 8/12 : Review de Pull request
+* mardi 30/11 : Review de Pull request
 
-* jeudi 10/12 : Présentation de l'app en V1
+* jeudi 2/12 : Présentation de l'app en V1
 
-* samedi 12/12 : Présentation de l'app et du site en V2
+* samedi 4/12 : Présentation de l'app et du site en V2
 
 ## Sprint review : Louis
 
