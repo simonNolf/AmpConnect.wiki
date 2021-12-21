@@ -27,9 +27,13 @@ Pour ma part je considère avoir activement participer a la dynamique du groupe 
 
 ## Conclusion
 
-Pour ma part, j'ai pris énormément de plaisir a la réalisation de ce projet , bien que celui-ci à mis mes nerfs a rude épreuve. Le groupe à été un énorme soutient que ce soit professionnellement parlant que personnellement. Je suis satisfait du mon travail réaliser surtout concernant la partie application Android ,c'est une matière entièrement nouvelle pour moi et  le résultat final me semble de bonne qualité.
+Pour ma part, j'ai pris énormément de plaisir a la réalisation de ce projet , bien que celui-ci à mis mes nerfs a rude épreuve. Le groupe à été un énorme soutient que ce soit professionnellement parlant que personnellement. 
+
+Je suis satisfait du mon travail réaliser surtout concernant la partie application Android ,c'est une matière entièrement nouvelle pour moi et  le résultat final me semble de bonne qualité.
 J'ai eut un peu de mal à me mettre au boulot lors du lancement du projet , mais j'ai rapidement pu me mettre à jour grâce à Simon et Wassim. 
+
 Notre projet n'ayant pas rempli tout ses objectifs initiaux je reste un peu déçus du rendu final du projet global. 
+
 L'encadrement de la part des professeurs m'a sembler correct bien que manquant de précision sur certains point. J'ai trouver le nombre de groupe par rapport au temps et au professeur présent quelque peut limité.
 
 Pour conclure ce projet est pour mois une réel expérience grandissante qui me motive dans mes choix de carrière.
