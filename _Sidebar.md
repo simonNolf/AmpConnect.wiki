@@ -9,7 +9,7 @@
 [Gestionnaire de sources]: https://github.com/simonNolf/AmpConnect
 [Gestionnaire de tâches]: https://www.notion.so/c0b85e0088db4fd5b0092bdf776ef919?v=e4accdfc62374f089dabeaf1b44c46e8
 [Gestionnaire de temps]: https://clockify.me/dashboard
-[Vidéo de présentation]: #
+[Vidéo de présentation]: https://www.youtube.com/embed/qciim7KvSAE
 
 ## 1. Projet
 * [Description textuelle du projet]
