@@ -5,7 +5,7 @@
 * [Gestionnaire de temps]
 * [Vidéo de présentation]
 
-[Application]: #
+[Application]: https://github.com/simonNolf/AmpConnect/tree/main/appli/app/build/outputs/apk/debug
 [Gestionnaire de sources]: https://github.com/simonNolf/AmpConnect
 [Gestionnaire de tâches]: https://www.notion.so/c0b85e0088db4fd5b0092bdf776ef919?v=e4accdfc62374f089dabeaf1b44c46e8
 [Gestionnaire de temps]: https://clockify.me/dashboard
