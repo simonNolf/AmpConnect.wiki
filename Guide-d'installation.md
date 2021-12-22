@@ -1,2 +1,2 @@
-Pour installé l'application, je vous invite a vous rendre sur notre site web : 
+Pour installer l'application, je vous invite à vous rendre sur notre site web : 
 [site web](https://ampconnect.louisdewilde.be)
