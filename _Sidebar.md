@@ -28,12 +28,10 @@
 * [Description du client]
 * [Description des utilisateurs]
 * [Réunion avec le client]
-* [Notes des réunions]
 
 [Description du client]: https://github.com/simonNolf/AmpliConnect/wiki/client
 [Description des utilisateurs]: https://github.com/simonNolf/AmpConnect/wiki/Description-de-l%27utilisateur
 [Réunion avec le client]: https://github.com/simonNolf/AmpConnect/wiki/R%C3%A9union-avec-le-client
-[Notes des réunions]: https://github.com/simonNolf/AmpConnect/wiki/Notes-des-r%C3%A9unions
 
 ## 3. Backlog
 * [Liste et description des différents utilisateurs]
